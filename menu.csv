@@ -1,0 +1,151 @@
+item_id,spot,name,price,prep_mins
+Q1,Quench,Retro Aloo Tikki Burger,55,7
+Q2,Quench,Classic Veggie Burger,65,7
+Q3,Quench,Crunchy Paneer Burger,85,9
+Q4,Quench,Maharaja Burger,120,10
+Q5,Quench,Arrabbiata Pasta,90,10
+Q6,Quench,Pink Sauce Pasta,90,10
+Q7,Quench,Aloo Wrap,70,7
+Q8,Quench,Tandoori Veggie Wrap,80,8
+Q9,Quench,Veg Paneer Wrap,90,8
+Q10,Quench,Classic Fries with Mayo,60,6
+Q11,Quench,Peri Peri Fries with Mayo,70,6
+Q12,Quench,Paneer Makhani Fries,85,8
+Q13,Quench,Chilli Cheese Garlic Bread,110,9
+Q14,Quench,Power Packed Tangy Salad,100,6
+Q15,Quench,Veg Masala Grilled Sandwich,65,6
+Q16,Quench,Creamy Cheese Corn Sandwich,75,7
+Q17,Quench,Bombay Street Style Sandwich,90,7
+Q18,Quench,Veg Delight Sub,90,7
+Q19,Quench,Paneer Tikka Sub,110,8
+Q20,Quench,Choco Waffle,70,8
+Q21,Quench,Nutella Waffle,95,8
+Q22,Quench,Chocolate Shake,70,4
+Q23,Quench,Cold Coffee Shake,70,4
+Q24,Quench,Choco Oreo Shake,85,5
+Q25,Quench,Hazelnut Cold Coffee Shake,85,5
+Q26,Quench,Blue Curacao Mocktail,70,3
+Q27,Quench,Mint Mojito,70,3
+Q28,Quench,Green Apple Mojito,70,3
+Q29,Quench,Watermelon Juice,60,3
+Q30,Quench,Pomegranate Juice,90,4
+H1,Hotspot,Double Maggi,45,5
+H2,Hotspot,Butter Maggi,50,5
+H3,Hotspot,Corn Maggi,50,5
+H4,Hotspot,Atta Masala Maggi,55,6
+H5,Hotspot,Peri Peri Maggi,55,6
+H6,Hotspot,Cheese Maggi,60,6
+H7,Hotspot,Butter Garlic Maggi,60,6
+H8,Hotspot,Schezwan Maggi,60,6
+H9,Hotspot,Onion Capsicum Butter Maggi,70,7
+H10,Hotspot,Corn and Cheese Maggi,70,7
+H11,Hotspot,Masala Penne with Tomato,60,8
+H12,Hotspot,Tomato Pazzta,60,7
+H13,Hotspot,Cheese Macaroni,60,7
+H14,Hotspot,Espresso,20,2
+H15,Hotspot,Masala Tea,20,2
+H16,Hotspot,Cappuccino,30,3
+H17,Hotspot,Cafe Latte,30,3
+H18,Hotspot,Ginger & Honey Tea,30,3
+H19,Hotspot,Cafe Mocha,35,3
+H20,Hotspot,Hot Chocolate,35,3
+H21,Hotspot,Hazelnut Cappuccino,40,3
+H22,Hotspot,Lemon Ice Tea (Regular),40,3
+H23,Hotspot,Lemon Ice Tea (Large),75,3
+H24,Hotspot,Special Masala Lemon Ice Tea (Regular),45,3
+H25,Hotspot,Frappe (Regular),55,4
+H26,Hotspot,Frappe (Large),105,4
+H27,Hotspot,Frappe Mocha,60,4
+H28,Hotspot,Cold Chocolate,60,4
+H29,Hotspot,Hazelnut Frappe,75,4
+H30,Hotspot,Kit Kat Frappe,75,4
+S1,Southern Stories,Plain Dosa,70,7
+S2,Southern Stories,Masala Dosa,80,8
+S3,Southern Stories,Rawa Dosa,90,9
+S4,Southern Stories,Podi Butter Masala Dosa,100,9
+S5,Southern Stories,Mysore Masala Dosa,110,9
+S6,Southern Stories,Ghee Roast Masala Dosa,120,9
+S7,Southern Stories,Cheese Masala Dosa,130,9
+S8,Southern Stories,Paper Masala Dosa,150,10
+S9,Southern Stories,Onion Uttapam,80,8
+S10,Southern Stories,Veg Uttapam,100,9
+S11,Southern Stories,Paneer Uttapam,120,9
+S12,Southern Stories,Aloo Pyaaz Paratha (1 pc),60,7
+S13,Southern Stories,Aloo Pyaaz Paratha (2 pcs),110,10
+S14,Southern Stories,Mixed Veg Paratha (1 pc),65,7
+S15,Southern Stories,Paneer Paratha (1 pc),75,8
+S16,Southern Stories,Paratha with Paneer Korma,130,10
+S17,Southern Stories,Idli Sambhar,70,5
+S18,Southern Stories,Vada Sambhar,75,6
+S19,Southern Stories,Idli Vada Combo,75,6
+S20,Southern Stories,Pav Bhaji,80,8
+S21,Southern Stories,Channa Kulcha,100,8
+S22,Southern Stories,Rajma Rice Bowl,120,6
+S23,Southern Stories,Chole Rice Bowl,120,6
+S24,Southern Stories,Chole Bhatura,130,9
+S25,Southern Stories,Filter Coffee,40,3
+S26,Southern Stories,Classic Cold Coffee,70,4
+S27,Southern Stories,Hazelnut Cold Coffee,85,4
+S28,Southern Stories,Oreo Coffee Shake,85,5
+S29,Southern Stories,Lassi,65,3
+S30,Southern Stories,Softy Cone,30,2
+I1,Infinity Kitchen,Aloo Samosa,20,3
+I2,Infinity Kitchen,Veg Patty,32,3
+I3,Infinity Kitchen,Samosa Chhole,60,5
+I4,Infinity Kitchen,Veg Burger,63,7
+I5,Infinity Kitchen,Crispy Paneer Burger,116,9
+I6,Infinity Kitchen,Maharaja Burger,140,10
+I7,Infinity Kitchen,White Sauce Pasta,105,10
+I8,Infinity Kitchen,Mix Sauce Pasta,126,10
+I9,Infinity Kitchen,Salted Fries (Half),74,6
+I10,Infinity Kitchen,Peri Peri Fries (Half),90,6
+I11,Infinity Kitchen,Cheese Fries,120,7
+I12,Infinity Kitchen,Aloo Tikki Sandwich,95,7
+I13,Infinity Kitchen,Cheese Corn Sandwich,126,8
+I14,Infinity Kitchen,Paneer Makhani Sandwich,147,9
+I15,Infinity Kitchen,Multigrain Veg Grilled Sandwich,73,7
+I16,Infinity Kitchen,Multigrain Crispy Paneer Sandwich,94,8
+I17,Infinity Kitchen,Garlic Toast with Cheese (2 pcs),68,6
+I18,Infinity Kitchen,Exotic Garlic Toast (2 pcs),79,6
+I19,Infinity Kitchen,Adrak Chai (Regular),16,3
+I20,Infinity Kitchen,Masala Chai (Regular),21,3
+I21,Infinity Kitchen,Cappuccino,60,4
+I22,Infinity Kitchen,Hot Chocolate,126,4
+I23,Infinity Kitchen,Cold Coffee (Regular),68,4
+I24,Infinity Kitchen,Caramel Cold Coffee (Regular),104,4
+I25,Infinity Kitchen,Nutella Frappe (With Icecream),158,5
+I26,Infinity Kitchen,Oreo Shake,147,5
+I27,Infinity Kitchen,Lotus Biscoff Shake,168,5
+I28,Infinity Kitchen,Classic Mint Mojito,105,3
+I29,Infinity Kitchen,Watermelon Mojito,105,3
+I30,Infinity Kitchen,Hot Brownie With Icecream,158,6
+SE1,Snapeats,Masala Chai (Cup),10,3
+SE2,Snapeats,Adrak Chai (Kulhar),20,3
+SE3,Snapeats,Cold Coffee,85,4
+SE4,Snapeats,Mint Mojito,85,3
+SE5,Snapeats,Kitkat Shake,85,5
+SE6,Snapeats,Veg Sandwich,69,6
+SE7,Snapeats,Paneer Tikka Sandwich,99,7
+SE8,Snapeats,Veg Burger,59,6
+SE9,Snapeats,Chicken Burger,129,8
+SE10,Snapeats,Classic Salted Fries,80,6
+SE11,Snapeats,Honey Chilly Potato,129,8
+SE12,Snapeats,Manchow Soup,99,6
+SE13,Snapeats,Veg Momos Steamed (8 Pcs),99,7
+SE14,Snapeats,Paneer Momos Steamed (8 Pcs),119,8
+SE15,Snapeats,Chicken Momos Steamed (8 Pcs),129,8
+SE16,Snapeats,Vada Pao,49,4
+SE17,Snapeats,Pao Bhaji,70,7
+SE18,Snapeats,Classic Bread Omelette,79,6
+SE19,Snapeats,Veg Kathi Roll,99,7
+SE20,Snapeats,Paneer Kathi Roll,119,8
+SE21,Snapeats,Egg Roll,89,7
+SE22,Snapeats,Chicken Shawarma Roll,159,9
+SE23,Snapeats,Malai Soya Chap (8 Pcs),199,11
+SE24,Snapeats,Tandoori Chicken Half (4 Pcs),199,14
+SE25,Snapeats,White Pasta,99,9
+SE26,Snapeats,Aloo Pyaz Parantha with Curd & Pickle,90,9
+SE27,Snapeats,Premium Thali Veg,199,12
+SE28,Snapeats,Veg Hakka Noodles,149,10
+SE29,Snapeats,Chicken Hakka Noodles,249,12
+SE30,Snapeats,Chicken Biryani with Sallan,299,12

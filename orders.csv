@@ -1,0 +1,4 @@
+order_id,student_id,spot,items,item_count,total,pickup,cook_start,created,status,txn_id,proof
+1,S26CSEU3103,Quench,Q1:1,1,55,12:42,12:35,01:05,Cancelled,,
+2,S26CSEU3103,Hotspot,H1:2,2,90,12:42,12:37,10:10,Awaiting payment,,
+3,S26CSEU3132,Quench,Q15:3,3,195,09:52,09:46,11:14,Confirmed,124557787878,Manual UTR
